@@ -1,11 +1,11 @@
 Welcome to the RandomGuys wiki!
 
-[Zadání](https://github.com/DavidAlgorim/RandomGuys/wiki/Zad%C3%A1n%C3%AD)
+* [zadání](https://github.com/DavidAlgorim/RandomGuys/wiki/Zad%C3%A1n%C3%AD)
 
 Požadavky:
-- [uživatelské role](https://github.com/DavidAlgorim/RandomGuys/wiki/U%C5%BEivatelsk%C3%A9-role)
-- [use case model](https://github.com/DavidAlgorim/RandomGuys/wiki/Use-Case)
-- detail use case
-- [class diagram](https://github.com/DavidAlgorim/RandomGuys/wiki/Class-diagram)
-- bussiness process model (BPMN)
-- wireframe a jejich pageflow
+* [uživatelské role](https://github.com/DavidAlgorim/RandomGuys/wiki/U%C5%BEivatelsk%C3%A9-role)
+* [use case model](https://github.com/DavidAlgorim/RandomGuys/wiki/Use-Case)
+* detail use case
+* [class diagram](https://github.com/DavidAlgorim/RandomGuys/wiki/Class-diagram)
+* bussiness process model (BPMN)
+* wireframe a jejich pageflow

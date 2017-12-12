@@ -7,7 +7,7 @@ IS pro rezervování a prodej lístků do kina, koncert, fotbal, hokej aj.
 * omezení
 * benefity
 2. zákazník si chce koupit lístek
-* -registrace
-* -přihlášení
-* -nákup lístku
-* -editace/správa nakoupených lístků
+* registrace
+* přihlášení
+* nákup lístku
+* editace/správa nakoupených lístků

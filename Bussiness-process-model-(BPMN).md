@@ -2,3 +2,15 @@
 ![Registrace](https://i.imgur.com/BftkJbJ.jpg)
 ### Nákup lístku
 ![Nakup](https://i.imgur.com/ci50gZN.jpg)
+### Vrácení lístku
+![Vraceni](https://i.imgur.com/mW7silw.jpg)
+### Využití bonusových bodů
+![Bonus](https://i.imgur.com/j9gADVE.jpg)
+### Historie nákupů
+![Historie](https://i.imgur.com/nZZfukn.jpg)
+Správa aplikace
+![Sprava](https://i.imgur.com/eYJguJH.jpg)
+### Správa organizátorů
+![Organizatori](https://i.imgur.com/faqRe9B.jpg)
+### Vytváření účtů správců
+![Spravci](https://i.imgur.com/r3aTRjX.jpg)

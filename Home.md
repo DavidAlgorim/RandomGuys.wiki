@@ -2,11 +2,9 @@ Welcome to the RandomGuys wiki!
 
 
 Požadavky:
-- uživatelské role
+- [uživatelské role](https://github.com/DavidAlgorim/RandomGuys/wiki/U%C5%BEivatelsk%C3%A9-role)
 - use case model
 - detail use case
 - class diagram
 - bussiness process model (BPMN)
 - wireframe a jejich pageflow
-
-5.12. - review

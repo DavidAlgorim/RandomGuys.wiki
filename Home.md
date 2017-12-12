@@ -1,6 +1,8 @@
 Welcome to the RandomGuys wiki!
 
-* [zadání](https://github.com/DavidAlgorim/RandomGuys/wiki/Zad%C3%A1n%C3%AD)
+
+[zadání](https://github.com/DavidAlgorim/RandomGuys/wiki/Zad%C3%A1n%C3%AD)
+
 
 Požadavky:
 * [uživatelské role](https://github.com/DavidAlgorim/RandomGuys/wiki/U%C5%BEivatelsk%C3%A9-role)

@@ -1,7 +1,7 @@
 ### Registrace uživatele
 ![Registrace](https://i.imgur.com/BftkJbJ.jpg)
 ### Nákup lístku
-![Nakup](https://i.imgur.com/ci50gZN.jpg)
+![Nakup](https://i.imgur.com/rJT1UNg.jpg)
 ### Vrácení lístku
 ![Vraceni](https://i.imgur.com/mW7silw.jpg)
 ### Využití bonusových bodů

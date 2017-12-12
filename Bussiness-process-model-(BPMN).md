@@ -1,1 +1,2 @@
-![Registrace](https://i.imgur.com/a/syd0R)
+### Registrace uživatele
+![Registrace](https://i.imgur.com/BftkJbJ.jpg)

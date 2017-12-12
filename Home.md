@@ -10,4 +10,4 @@ Požadavky:
 * detail use case
 * [class diagram](https://github.com/DavidAlgorim/RandomGuys/wiki/Class-diagram)
 * [business process model (BPMN)](https://github.com/DavidAlgorim/RandomGuys/wiki/Bussiness-process-model-(BPMN))
-* wireframe a jejich pageflow
+* [wireframe a jejich pageflow](https://drive.google.com/open?id=1RyNWxaE8hzboQgP2i_wp3oKfZRRd-Bu6)

@@ -1,0 +1,1 @@
+![Class diagram](https://i.imgur.com/iSlfLI4.png)

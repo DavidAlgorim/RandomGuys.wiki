@@ -1,1 +1,1 @@
-![Registrace](https://imgur.com/a/syd0R)
+![Registrace](https://i.imgur.com/a/syd0R)

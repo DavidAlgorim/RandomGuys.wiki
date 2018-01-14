@@ -1,1 +1,1 @@
-![Class diagram](https://i.imgur.com/iSlfLI4.png)
+[![Class diagram](https://i.imgur.com/iSlfLI4.png)](https://i.imgur.com/iSlfLI4.png)
